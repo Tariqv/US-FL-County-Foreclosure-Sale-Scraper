@@ -2,6 +2,7 @@ COUNTY_URLS = {
     "ALACHUA": "https://www.alachua.realforeclose.com",
     "BAY": "https://bay.realforeclose.com",
     "BAKER": "https://baker.realforeclose.com",
+    "BREVARD": "https://www.brevard.realforeclose.com",
     "BROWARD": "https://www.broward.realforeclose.com",
     "CHARLOTTE": "https://www.charlotte.realforeclose.com",
     "CLAY": "https://www.clay.realforeclose.com",
